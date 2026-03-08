@@ -1,0 +1,1 @@
+"""IranWarNewsBot package."""

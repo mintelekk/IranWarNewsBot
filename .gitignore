@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Local runtime files
+.env
+logs/
+data/*.db
+
+# Editor
+.vscode/

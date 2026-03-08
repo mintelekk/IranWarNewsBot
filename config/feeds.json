@@ -1,0 +1,52 @@
+[
+  {
+    "name": "The Guardian World",
+    "url": "https://www.theguardian.com/world/rss",
+    "status": "active"
+  },
+  {
+    "name": "BBC World",
+    "url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+    "status": "active"
+  },
+  {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/xml/rss/all.xml",
+    "status": "active"
+  },
+  {
+    "name": "NPR World",
+    "url": "https://feeds.npr.org/1004/rss.xml",
+    "status": "active"
+  },
+  {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+    "status": "active"
+  },
+  {
+    "name": "US State Department Press",
+    "url": "https://www.state.gov/press-releases/feed/",
+    "status": "active"
+  },
+  {
+    "name": "Reuters World",
+    "url": "https://feeds.reuters.com/Reuters/worldNews",
+    "status": "pending"
+  },
+  {
+    "name": "Reuters Top",
+    "url": "https://feeds.reuters.com/reuters/topNews",
+    "status": "pending"
+  },
+  {
+    "name": "AP Top",
+    "url": "https://apnews.com/hub/ap-top-news?output=amp",
+    "status": "pending"
+  },
+  {
+    "name": "EEAS",
+    "url": "https://www.eeas.europa.eu/rss_en?language_content_entity=en",
+    "status": "pending"
+  }
+]
